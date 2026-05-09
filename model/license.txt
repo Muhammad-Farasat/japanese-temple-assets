@@ -1,0 +1,11 @@
+Model Information:
+* title:	Chinese Temple
+* source:	https://sketchfab.com/3d-models/chinese-temple-01c6a525a8144693b1eb2446f761051c
+* author:	Thomas.Osterhammel (https://sketchfab.com/Thost)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Chinese Temple" (https://sketchfab.com/3d-models/chinese-temple-01c6a525a8144693b1eb2446f761051c) by Thomas.Osterhammel (https://sketchfab.com/Thost) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
